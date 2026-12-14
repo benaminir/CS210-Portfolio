@@ -11,21 +11,11 @@ An item-tracking program for a grocery store. It reads a day's purchase records,
 - File input and output with `ifstream` / `ofstream`
 - Case-insensitive item lookup and full input validation
 
-## Project Two – Airgead Banking
-`Project-Two-Airgead-Banking/`
-
-An investment calculator that shows how money grows with compound interest. The user enters an initial investment, monthly deposit, annual interest rate and number of years. The program prints year-end balances and earned interest, with and without the monthly deposits.
-
-- `Banking` class with validated setters
-- Month-by-month compound interest calculation
-- Formatted reports using `iomanip`
-
 ## Building
-Each project builds in Visual Studio or with g++:
+Builds in Visual Studio or with g++:
 
 ```
 g++ -std=c++17 -o grocer GroceryMain.cpp GroceryTracker.cpp
-g++ -std=c++17 -o banking BankingMain.cpp Banking.cpp
 ```
 
-The Corner Grocer program needs `CS210_Project_Three_Input_File.txt` in the folder it runs from.
+The program needs `CS210_Project_Three_Input_File.txt` in the folder it runs from.

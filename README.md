@@ -45,5 +45,3 @@ Writing clear comments and keeping my code organized will help me in any other c
 **How did you make this program maintainable, readable, and adaptable?**
 
 I used comments to explain each function and clear names for the variables. The class is in its own files, separate from the menu, and values like the file names and column widths are constants, so they only need to be changed in one place.
-
-*I used Claude (AI) to support my work on this project and to brainstorm and edit this reflection.*
